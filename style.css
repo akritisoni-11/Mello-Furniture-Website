@@ -727,6 +727,10 @@ p {
   transform: scale(1.06);
 }
 
+.round-action.add-to-bag.is-in-bag {
+  background: #e98770;
+}
+
 .favorite-toggle {
   position: absolute;
   top: 14px;
